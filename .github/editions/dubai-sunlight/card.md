@@ -1,5 +1,5 @@
 <!--hf-->
-<p align="center"><a href="https://github.com/taza-ae/dubai-sunlight"><img src="img/cover.webp" alt="Sun on a Dubai home: which side gets the sun, month by month. By Taza." width="100%"></a></p>
+<p align="center"><a href="https://github.com/taza-ae/dubai-sunlight"><img src="img/cover.png" alt="Sun on a Dubai home: which side gets the sun, month by month. By Taza." width="100%"></a></p>
 <!--/hf-->
 
 # Dubai sunlight on walls, by direction, month and hour
