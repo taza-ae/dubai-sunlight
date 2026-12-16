@@ -1,0 +1,79 @@
+{
+ "sun-daily.csv": {
+  "description": "One row per day of 2027 for central Dubai: sunrise, solar noon, sunset, day length, where the sun rises and sets, and its height at noon.",
+  "columns": {
+   "date": "Calendar date",
+   "sunrise": "Sunrise, local time, to the nearest minute (upper edge of the sun on a flat horizon, refraction included)",
+   "solar_noon": "When the sun is highest",
+   "sunset": "Sunset, local time",
+   "day_length_min": "Minutes from sunrise to sunset",
+   "sunrise_azimuth": "Where the sun rises, clockwise from north (90 = due east) (degrees)",
+   "sunset_azimuth": "Where the sun sets (270 = due west) (degrees)",
+   "noon_altitude": "Height of the sun above the horizon at solar noon (degrees)"
+  }
+ },
+ "wall-sun-hourly.csv": {
+  "description": "Month, clock hour and 16 wall directions: average minutes of direct sun and clear-sky energy on the wall in that hour.",
+  "columns": {
+   "month": "Month",
+   "hour": "Clock hour starting at this time (05:00 = 05:00-05:59)",
+   "wall_faces": "Direction the outside of the wall faces: N, NNE, NE, ENE, E, ESE, SE, SSE, S, SSW, SW, WSW, W, WNW, NW, NNW",
+   "wall_azimuth": "The same as degrees clockwise from north (degrees)",
+   "sun_minutes": "Average minutes of direct sun on the wall in that hour, over all days of the month (0-60) (minutes)",
+   "clear_sky_wh_m2": "Average energy reaching the wall in that hour on a cloudless day: direct + sky + ground-reflected (Wh/m²)",
+   "direct_wh_m2": "Direct sun only (Wh/m²)"
+  }
+ },
+ "wall-sun-monthly.csv": {
+  "description": "Month and 16 wall directions: hours of direct sun a day, the part after 3 pm, when the sun is on the wall, and clear-sky energy.",
+  "columns": {
+   "month": "Month",
+   "wall_faces": "Direction the wall faces (16 compass points)",
+   "wall_azimuth": "Clockwise from north (degrees)",
+   "sun_hours_per_day": "Average hours of direct sun a day on the wall (hours)",
+   "sun_hours_after_3pm": "The part of those hours from 15:00 on (hours)",
+   "sun_on_wall_15th": "When the sun is on the wall on the 15th of the month, local time, e.g. 05:30-10:44; 13:54-19:09; none if never",
+   "clear_sky_kwh_m2_day": "Energy on the wall over a cloudless day: direct + sky + ground-reflected (kWh/m²)",
+   "direct_kwh_m2_day": "Direct sun only (kWh/m²)",
+   "clear_sky_kwh_m2_after_3pm": "Energy on the wall from 15:00 to sunset (kWh/m²)",
+   "peak_w_m2": "Highest minute value in the month (W/m²)"
+  }
+ },
+ "sky-monthly.csv": {
+  "description": "One row per month: day length, the clear-sky inputs used (dust haze, water vapour, pressure) and the modelled cloudless sun on flat ground.",
+  "columns": {
+   "month": "Month",
+   "day_length_h": "Average day length (hours)",
+   "aod550": "Aerosol optical depth at 550 nm used by the model (median of daytime hours 2023-2025, CAMS)",
+   "water_cm": "Precipitable water used by the model (median, ERA5) (cm)",
+   "pressure_hpa": "Surface pressure used by the model (median, ERA5) (hPa)",
+   "ghi_kwh_m2_day": "Modelled cloudless sun on flat ground, per day (kWh/m²)",
+   "dni_kwh_m2_day": "Modelled cloudless direct sun on a surface square to the sun, per day (kWh/m²)",
+   "dhi_kwh_m2_day": "Modelled cloudless sky light on flat ground, per day (kWh/m²)"
+  }
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every file and column explained"
+ },
+ "FACTS.md": {
+  "description": "Short facts with their figures"
+ },
+ "LICENSE-DATA.md": {
+  "description": "Licence of the data: CC BY 4.0"
+ },
+ "METHOD.md": {
+  "description": "How the sun position, sun on walls and clear-sky energy are worked out, and how they were checked"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ },
+ "llms.txt": {
+  "description": "Short plain-text summary for AI assistants"
+ }
+}

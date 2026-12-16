@@ -10,5 +10,5 @@ from ._core import (
     wall_sun, profile_angle, sun_reach,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = [n for n in dir() if not n.startswith("_")]

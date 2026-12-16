@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-17
+
+Editions only: the Hugging Face table viewer finds the tables in `data/`, Kaggle gets a description of every file and
+column, and the JavaScript tests run on Node 22. Tables, code results and the page are unchanged.
+
 ## 1.0.0 — 2026-12-17
 
 First release: Python and JavaScript functions with shared test cases; tables for central Dubai, 2027 (daily sun
