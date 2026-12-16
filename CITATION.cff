@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-sunlight. If you use this work in research, please cite it as below."
+type: software
+title: "dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly"
+abstract: >-
+  Sun position, sunrise and sunset, hours of direct sun and modelled clear-sky strength on vertical walls facing
+  16 compass directions in Dubai, by month and hour, and how far sun reaches into a room through a window under a
+  balcony. Python and JavaScript functions without dependencies, tested on shared cases and checked against NASA JPL
+  Horizons, the US Naval Observatory and NREL's Solar Position Algorithm; tables for central Dubai sampled every
+  minute of 2027; an interactive compass page. Sun position follows NOAA's solar calculator formulas; clear sky
+  follows Bird and Hulstrom (1981) with Dubai's monthly dust (CAMS) and moisture (ERA5). Shade from other buildings
+  is not included.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://github.com/taza-ae/dubai-sunlight"
+repository-code: "https://github.com/taza-ae/dubai-sunlight"
+license: MIT
+keywords:
+  - Dubai
+  - UAE
+  - sunlight
+  - sun path
+  - solar position
+  - facade orientation
+  - clear-sky irradiance
+  - housing

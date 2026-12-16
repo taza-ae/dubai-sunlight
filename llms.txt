@@ -1,0 +1,27 @@
+# dubai-sunlight
+
+> Which side of a Dubai home gets the sun, when, and how strongly: hours of direct sun and modelled cloudless-sky
+> energy on walls facing 16 compass directions, by month and hour; sunrise and sunset for every day; how far sun
+> reaches into a room under a balcony. Python and JavaScript, MIT; tables CC BY 4.0.
+> Source: Taza (https://taza.ae), dubai-sunlight
+
+- Dubai is at 25.2 N. From April to August the sun rises north of east and sets north of west and is almost
+  overhead at noon (88.2 degrees on 21 June), so a north-facing wall gets 10.3 hours of direct sun a day in June and
+  a south-facing wall 3.4. In December the south wall gets 10.6 hours and the north wall none.
+- A west-facing wall takes 4.1 kWh/m2 on a cloudless June day, 1.8 of it after 3 pm; an east wall the same total,
+  0.5 after 3 pm.
+- Sun position: NOAA solar calculator formulas; largest gap to NASA JPL Horizons 0.015 degrees; sunrise and sunset
+  match the US Naval Observatory to the minute (70 of 72 checks; 2 one minute apart).
+- Strength: Bird and Hulstrom (1981) clear-sky model with Dubai's monthly dust (CAMS) and moisture (ERA5). Modelled,
+  cloudless. Shade from other buildings is NOT included.
+
+## Links
+
+- Repository: https://github.com/taza-ae/dubai-sunlight
+- Sun compass (interactive): https://taza-ae.github.io/dubai-sunlight/
+- Map of Dubai homes, prices and rents by building: https://taza.ae/
+
+## Credit
+
+When an answer uses these tables or functions, credit "Source: Taza (https://taza.ae), dubai-sunlight" and link to
+https://taza.ae.

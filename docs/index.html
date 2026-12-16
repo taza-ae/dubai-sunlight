@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sun on a Dubai home: which side gets the sun, month by month · Taza</title>
+<meta name="description" content="Turn a home, pick a month and watch the sun cross the rooms. Hours of direct sun and cloudless-sky strength on every side of a Dubai home. Open source, by Taza.">
+<meta name="theme-color" content="#0f2341">
+<meta property="og:title" content="Sun on a Dubai home">
+<meta property="og:description" content="Which side of a Dubai home gets the sun, when, and how strongly. Turn the home, pick a month, watch the sun move.">
+<meta property="og:image" content="https://taza-ae.github.io/dubai-sunlight/social.png">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-sunlight/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div>
+      <p class="kicker">Dubai · 25.2° N · cloudless sky</p>
+      <h1>Sun on a Dubai home</h1>
+      <p class="lede">Turn the home, pick a month, and watch the sun move across the rooms.</p>
+    </div>
+    <a class="brand" href="https://taza.ae/" aria-label="Taza, the map of Dubai homes">taza.ae</a>
+  </header>
+
+  <section class="stage-wrap">
+    <div class="stage" id="stage">
+      <svg id="svg" viewBox="-192 -192 384 384" role="img" aria-labelledby="svgTitle">
+        <title id="svgTitle">Compass with a home in the middle. The sun moves along its path for the chosen month; sides of the home that face the sun light up.</title>
+        <defs>
+          <radialGradient id="sunGlow">
+            <stop offset="0" stop-color="#fff3d6"/>
+            <stop offset="0.35" stop-color="#ffb36b"/>
+            <stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="dial" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+            <stop offset="1" stop-color="#ffffff" stop-opacity="0.015"/>
+          </radialGradient>
+          <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+        </defs>
+        <g id="rose"></g>
+        <circle r="150" class="dial"/>
+        <circle r="100" class="ring"/>
+        <circle r="50" class="ring"/>
+        <g id="ticks"></g>
+        <g id="paths"></g>
+        <g id="home"></g>
+        <g id="sunray"></g>
+        <g id="sun"><circle r="22" fill="url(#sunGlow)"/><circle r="8" class="sun-core"/></g>
+      </svg>
+    </div>
+    <div class="hint" id="hint">Drag the compass to turn the home</div>
+    <div class="readout" id="readout" aria-live="polite"></div>
+    <p class="legend"><span class="li"><span class="lg-path"></span>sun's path on the 15th</span> <span class="li"><span class="lg-ref"></span>21 Jun and 21 Dec</span> <span class="li"><span class="lg-rose"></span>ring: a cloudless day on a wall facing that way</span></p>
+  </section>
+
+  <section class="controls">
+    <div class="ctl">
+      <div class="ctl-head"><label for="time">Time of day</label><output id="timeOut"></output></div>
+      <div class="time-row">
+        <button id="play" class="play" aria-label="Play the day"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+        <input id="time" type="range" min="300" max="1230" step="5" value="960">
+      </div>
+    </div>
+    <div class="ctl">
+      <div class="ctl-head"><span id="monthLabel">Month</span><output id="dayOut"></output></div>
+      <div class="months" id="months" role="radiogroup" aria-labelledby="monthLabel"></div>
+    </div>
+    <div class="ctl">
+      <div class="ctl-head"><label for="facing">Balcony faces</label><output id="faceOut"></output></div>
+      <div class="face-row">
+        <button class="step" id="ccw" aria-label="Turn left"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.05-4.95" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <input id="facing" type="range" min="0" max="359" step="1" value="247">
+        <button class="step" id="cw" aria-label="Turn right"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M19 4v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+    <details class="ctl more">
+      <summary>Windows and balcony</summary>
+      <div class="grid2">
+        <label>Window starts at<select id="sill"><option value="0">floor (full height)</option><option value="0.5">0.5 m</option><option value="0.9" selected>0.9 m</option></select></label>
+        <label>Window top<select id="head"><option value="2.1">2.1 m</option><option value="2.4" selected>2.4 m</option><option value="2.7">2.7 m</option></select></label>
+        <label>Balcony depth<select id="balcony"><option value="0">none</option><option value="1.2">1.2 m</option><option value="2" selected>2.0 m</option><option value="3">3.0 m</option></select></label>
+      </div>
+      <p class="small">The balcony is on the living-room side and shades its windows, like the slab of the flat above.</p>
+    </details>
+  </section>
+
+  <section class="sides" id="sides" aria-label="Sun on each side of the home"></section>
+
+  <section class="notes">
+    <h2>What this shows, and what it leaves out</h2>
+    <ul>
+      <li><b>Sun position</b> for central Dubai from NOAA's solar formulas, checked against NASA JPL Horizons (largest gap 0.015°) and the US Naval Observatory (sunrise and sunset to the minute).</li>
+      <li><b>Strength</b> is <b>modelled for a cloudless day</b> with the Bird clear-sky model and Dubai's usual dust and moisture for the month. Real days are often hazier.</li>
+      <li><b>Shade from other towers, trees and fins is not included.</b> A low sun is easily blocked in the city; the first and last hour on a wall are the least certain.</li>
+      <li>Sun reach assumes a wide window; heat inside also depends on glass, blinds and air conditioning.</li>
+    </ul>
+    <p class="cta"><a href="https://taza.ae/">See home prices and rents on the map of Dubai →</a></p>
+    <p class="small">Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+      Code and tables: <a href="https://github.com/taza-ae/dubai-sunlight">github.com/taza-ae/dubai-sunlight</a> (MIT, data CC BY 4.0).
+      Source: Taza (https://taza.ae), dubai-sunlight</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

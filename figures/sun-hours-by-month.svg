@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hours of direct sun a day on walls facing north, east, south and west, Dubai, by month</title><desc id="d">Line chart. In June a north-facing wall gets about 10 hours of direct sun a day and a south-facing wall about 3; in December the south wall gets about 10.6 hours and the north wall none. East and west walls get 5 to 7 hours all year. Cloudless sky, no shade from other buildings.</desc>
+<style>
+ .bg{fill:#ffffff}.t{fill:#16294d;font-weight:700}.s{fill:#5b6b7d}.g{stroke:#e3e8ee}.a{fill:#5b6b7d}.src{fill:#7b8896}
+ @media (prefers-color-scheme: dark){.bg{fill:#0f2341}.t{fill:#eaf4f6}.s{fill:#a8c0cc}.g{stroke:#264363}.a{fill:#a8c0cc}.src{fill:#8aa6b4}}
+</style>
+<rect class="bg" width="1000" height="560"/>
+<text x="70" y="44" font-size="25" class="t">In summer a north wall in Dubai gets more sun than a south wall</text>
+<text x="70" y="74" font-size="16" class="s">Direct sun a day on a wall facing each way, monthly average. Cloudless, no shade from towers. East and west share a line.</text>
+<line x1="70" x2="785" y1="480.0" y2="480.0" class="g" stroke-width="1"/>
+<text x="60" y="485.0" font-size="13" text-anchor="end" class="a">0 h</text>
+<line x1="70" x2="785" y1="420.0" y2="420.0" class="g" stroke-width="1"/>
+<text x="60" y="425.0" font-size="13" text-anchor="end" class="a">2 h</text>
+<line x1="70" x2="785" y1="360.0" y2="360.0" class="g" stroke-width="1"/>
+<text x="60" y="365.0" font-size="13" text-anchor="end" class="a">4 h</text>
+<line x1="70" x2="785" y1="300.0" y2="300.0" class="g" stroke-width="1"/>
+<text x="60" y="305.0" font-size="13" text-anchor="end" class="a">6 h</text>
+<line x1="70" x2="785" y1="240.0" y2="240.0" class="g" stroke-width="1"/>
+<text x="60" y="245.0" font-size="13" text-anchor="end" class="a">8 h</text>
+<line x1="70" x2="785" y1="180.0" y2="180.0" class="g" stroke-width="1"/>
+<text x="60" y="185.0" font-size="13" text-anchor="end" class="a">10 h</text>
+<line x1="70" x2="785" y1="120.0" y2="120.0" class="g" stroke-width="1"/>
+<text x="60" y="125.0" font-size="13" text-anchor="end" class="a">12 h</text>
+<text x="70.0" y="504" font-size="13" text-anchor="middle" class="a">Jan</text>
+<text x="135.0" y="504" font-size="13" text-anchor="middle" class="a">Feb</text>
+<text x="200.0" y="504" font-size="13" text-anchor="middle" class="a">Mar</text>
+<text x="265.0" y="504" font-size="13" text-anchor="middle" class="a">Apr</text>
+<text x="330.0" y="504" font-size="13" text-anchor="middle" class="a">May</text>
+<text x="395.0" y="504" font-size="13" text-anchor="middle" class="a">Jun</text>
+<text x="460.0" y="504" font-size="13" text-anchor="middle" class="a">Jul</text>
+<text x="525.0" y="504" font-size="13" text-anchor="middle" class="a">Aug</text>
+<text x="590.0" y="504" font-size="13" text-anchor="middle" class="a">Sep</text>
+<text x="655.0" y="504" font-size="13" text-anchor="middle" class="a">Oct</text>
+<text x="720.0" y="504" font-size="13" text-anchor="middle" class="a">Nov</text>
+<text x="785.0" y="504" font-size="13" text-anchor="middle" class="a">Dec</text>
+<polyline points="70.0,480.0 135.0,480.0 200.0,471.0 265.0,371.4 330.0,251.7 395.0,171.3 460.0,212.1 525.0,325.8 590.0,444.3 655.0,480.0 720.0,480.0 785.0,480.0" fill="none" stroke="#3b6fb6" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="480.0" r="3.6" fill="#3b6fb6"/>
+<circle cx="135.0" cy="480.0" r="3.6" fill="#3b6fb6"/>
+<circle cx="200.0" cy="471.0" r="3.6" fill="#3b6fb6"/>
+<circle cx="265.0" cy="371.4" r="3.6" fill="#3b6fb6"/>
+<circle cx="330.0" cy="251.7" r="3.6" fill="#3b6fb6"/>
+<circle cx="395.0" cy="171.3" r="3.6" fill="#3b6fb6"/>
+<circle cx="460.0" cy="212.1" r="3.6" fill="#3b6fb6"/>
+<circle cx="525.0" cy="325.8" r="3.6" fill="#3b6fb6"/>
+<circle cx="590.0" cy="444.3" r="3.6" fill="#3b6fb6"/>
+<circle cx="655.0" cy="480.0" r="3.6" fill="#3b6fb6"/>
+<circle cx="720.0" cy="480.0" r="3.6" fill="#3b6fb6"/>
+<circle cx="785.0" cy="480.0" r="3.6" fill="#3b6fb6"/>
+<text x="797.0" y="485.0" font-size="15" font-weight="700" fill="#3b6fb6">North-facing 0.0 h</text>
+<polyline points="70.0,158.1 135.0,141.9 200.0,129.9 265.0,207.3 330.0,308.4 395.0,379.5 460.0,342.9 525.0,245.4 590.0,147.9 655.0,134.1 720.0,153.3 785.0,163.2" fill="none" stroke="#e39a1c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="158.1" r="3.6" fill="#e39a1c"/>
+<circle cx="135.0" cy="141.9" r="3.6" fill="#e39a1c"/>
+<circle cx="200.0" cy="129.9" r="3.6" fill="#e39a1c"/>
+<circle cx="265.0" cy="207.3" r="3.6" fill="#e39a1c"/>
+<circle cx="330.0" cy="308.4" r="3.6" fill="#e39a1c"/>
+<circle cx="395.0" cy="379.5" r="3.6" fill="#e39a1c"/>
+<circle cx="460.0" cy="342.9" r="3.6" fill="#e39a1c"/>
+<circle cx="525.0" cy="245.4" r="3.6" fill="#e39a1c"/>
+<circle cx="590.0" cy="147.9" r="3.6" fill="#e39a1c"/>
+<circle cx="655.0" cy="134.1" r="3.6" fill="#e39a1c"/>
+<circle cx="720.0" cy="153.3" r="3.6" fill="#e39a1c"/>
+<circle cx="785.0" cy="163.2" r="3.6" fill="#e39a1c"/>
+<text x="797.0" y="168.2" font-size="15" font-weight="700" fill="#e39a1c">South-facing 10.6 h</text>
+<polyline points="70.0,319.2 135.0,310.8 200.0,300.3 265.0,289.2 330.0,279.9 395.0,275.4 460.0,277.5 525.0,285.6 590.0,296.1 655.0,307.2 720.0,316.8 785.0,321.6" fill="none" stroke="#f0602b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="319.2" r="3.6" fill="#f0602b"/>
+<circle cx="135.0" cy="310.8" r="3.6" fill="#f0602b"/>
+<circle cx="200.0" cy="300.3" r="3.6" fill="#f0602b"/>
+<circle cx="265.0" cy="289.2" r="3.6" fill="#f0602b"/>
+<circle cx="330.0" cy="279.9" r="3.6" fill="#f0602b"/>
+<circle cx="395.0" cy="275.4" r="3.6" fill="#f0602b"/>
+<circle cx="460.0" cy="277.5" r="3.6" fill="#f0602b"/>
+<circle cx="525.0" cy="285.6" r="3.6" fill="#f0602b"/>
+<circle cx="590.0" cy="296.1" r="3.6" fill="#f0602b"/>
+<circle cx="655.0" cy="307.2" r="3.6" fill="#f0602b"/>
+<circle cx="720.0" cy="316.8" r="3.6" fill="#f0602b"/>
+<circle cx="785.0" cy="321.6" r="3.6" fill="#f0602b"/>
+<text x="797.0" y="326.6" font-size="15" font-weight="700" fill="#f0602b">East- and west-facing 5.3 h</text>
+<text x="395.0" y="157.3" font-size="14" text-anchor="middle" fill="#3b6fb6" font-weight="700">10.3 h</text>
+<text x="395.0" y="403.5" font-size="14" text-anchor="middle" fill="#e39a1c" font-weight="700">3.4 h</text>
+<text x="70" y="538" font-size="12.5" class="src">Source: Taza (https://taza.ae), dubai-sunlight. Sun position: NOAA formulas, central Dubai 25.20 N 55.27 E, every minute of 2027. CC BY 4.0</text>
+</svg>

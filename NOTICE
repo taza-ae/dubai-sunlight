@@ -1,0 +1,23 @@
+dubai-sunlight
+Source: Taza (https://taza.ae), dubai-sunlight
+
+Code: MIT licence (see LICENSE), copyright Taza.
+Tables in data/, charts in figures/, pictures in img/ and docs/, and text: CC BY 4.0, Taza (see LICENSE-DATA.md).
+
+The clear-sky tables use monthly medians computed by Taza from:
+- Copernicus Atmosphere Monitoring Service (CAMS) global atmospheric composition forecasts (aerosol optical depth),
+  accessed through the Open-Meteo air-quality API (CC BY 4.0). Generated using Copernicus Atmosphere Monitoring
+  Service information 2023-2025; neither the European Commission nor ECMWF is responsible for any use of it.
+- ERA5 hourly data on single levels (precipitable water, surface pressure), Copernicus Climate Change Service,
+  accessed through the Open-Meteo historical weather API (CC BY 4.0). Contains modified Copernicus Climate Change
+  Service information 2023-2025.
+
+The reference files in reference/ are answers from NASA JPL Horizons (https://ssd.jpl.nasa.gov/horizons/) and the
+US Naval Observatory Astronomical Applications API (https://aa.usno.navy.mil/), US government works.
+
+Sun position follows the formulas of NOAA's Solar Calculator (NOAA Global Monitoring Laboratory) after Jean Meeus.
+Clear sky: Bird, R. E., and Hulstrom, R. L. (1981), SERI/TR-642-761.
+
+No real building is used or shown. Shade from other buildings is not included.
+
+Apps, websites and AI products that use this work: please link to https://taza.ae

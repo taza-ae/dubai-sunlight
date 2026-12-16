@@ -1,0 +1,17 @@
+{
+  "name": "dubai-sunlight",
+  "version": "1.0.0",
+  "description": "Which side of a Dubai home gets the sun, when, and how strongly: sun position, sunrise and sunset, sun on walls facing any direction, clear-sky strength and how far sun reaches into a room. No dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["dubai", "uae", "sun", "sunlight", "solar", "sun-path", "facade", "orientation", "noaa", "clear-sky"],
+  "homepage": "https://github.com/taza-ae/dubai-sunlight#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/taza-ae/dubai-sunlight.git", "directory": "js" },
+  "author": "Taza <info@taza.ae> (https://taza.ae)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

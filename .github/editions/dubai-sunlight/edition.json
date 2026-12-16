@@ -1,0 +1,27 @@
+{
+  "name": "dubai-sunlight",
+  "github": "taza-ae/dubai-sunlight",
+  "doi": "",
+  "title": "Dubai Sunlight on Walls by Direction and Month",
+  "subtitle": "Hours of direct sun and clear-sky energy on walls facing 16 directions",
+  "pretty_name": "Dubai sunlight by wall direction, month and hour",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/sun-daily.csv", "data/wall-sun-hourly.csv", "data/wall-sun-monthly.csv", "data/sky-monthly.csv", "DATA-DICTIONARY.md", "METHOD.md", "FACTS.md", "LICENSE-DATA.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": ["figures/sun-hours-by-month.svg"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "sunlight", "solar", "sun-path", "building-orientation", "clear-sky", "housing", "open-data", "tabular"],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {"config_name": "wall_sun_monthly", "data_files": "wall-sun-monthly.csv", "default": true},
+    {"config_name": "wall_sun_hourly", "data_files": "wall-sun-hourly.csv"},
+    {"config_name": "sun_daily", "data_files": "sun-daily.csv"},
+    {"config_name": "sky_monthly", "data_files": "sky-monthly.csv"}
+  ],
+  "kaggle_keywords": ["earth and nature", "atmospheric science", "housing", "asia", "tabular"],
+  "notebook_title": "",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-sunlight"
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dubai-sunlight"
+version = "1.0.0"
+description = "Which side of a Dubai home gets the sun, when, and how strongly: sun position, sunrise and sunset, sun on walls facing any direction, clear-sky strength, sun reach into a room. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Taza", email = "info@taza.ae"}]
+keywords = ["dubai", "uae", "sun", "sunlight", "solar position", "sun path", "facade", "orientation", "clear sky", "noaa"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/taza-ae/dubai-sunlight"
+Source = "https://github.com/taza-ae/dubai-sunlight/tree/main/python"
+Issues = "https://github.com/taza-ae/dubai-sunlight/issues"
+"Sun compass" = "https://taza-ae.github.io/dubai-sunlight/"
+"Dubai home price map" = "https://taza.ae/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dubai_sunlight = ["py.typed"]
