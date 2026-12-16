@@ -16,10 +16,10 @@
   "hf_tags": ["dubai", "uae", "sunlight", "solar", "sun-path", "building-orientation", "clear-sky", "housing", "open-data", "tabular"],
   "hf_size": "1K<n<10K",
   "hf_configs": [
-    {"config_name": "wall_sun_monthly", "data_files": "wall-sun-monthly.csv", "default": true},
-    {"config_name": "wall_sun_hourly", "data_files": "wall-sun-hourly.csv"},
-    {"config_name": "sun_daily", "data_files": "sun-daily.csv"},
-    {"config_name": "sky_monthly", "data_files": "sky-monthly.csv"}
+    {"config_name": "wall_sun_monthly", "data_files": "data/wall-sun-monthly.csv", "default": true},
+    {"config_name": "wall_sun_hourly", "data_files": "data/wall-sun-hourly.csv"},
+    {"config_name": "sun_daily", "data_files": "data/sun-daily.csv"},
+    {"config_name": "sky_monthly", "data_files": "data/sky-monthly.csv"}
   ],
   "kaggle_keywords": ["earth and nature", "atmospheric science", "housing", "asia", "tabular"],
   "notebook_title": "",
