@@ -27,6 +27,10 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}).
 | `sky-monthly.csv` | The dust, moisture and pressure fed to the clear-sky model, and the resulting sun on flat ground |
 | `DATA-DICTIONARY.md`, `METHOD.md`, `FACTS.md` | Every column; how it is made; ten quotable facts |
 
+<!--kaggle-->
+A starter notebook with charts (pandas and matplotlib only) is in the **Code** tab.
+<!--/kaggle-->
+
 ## Method and limits
 
 Sun position: NOAA solar calculator formulas, checked against NASA JPL Horizons (largest gap 0.015°) and the US Naval
