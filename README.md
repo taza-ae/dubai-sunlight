@@ -181,11 +181,11 @@ See [every building and area of Dubai](https://taza.ae/dubai/) with registered s
 ## How to cite
 
 ```bibtex
-@software{taza_dubai_sunlight_2027,
+@software{taza_dubai_sunlight,
   author    = {{Taza}},
   title     = {dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly},
   year      = {2026},
-  version   = {1.0.0},
+  version   = {1.0.2},
   url       = {https://github.com/taza-ae/dubai-sunlight},
   note      = {Source: Taza (https://taza.ae), dubai-sunlight}
 }
