@@ -1,6 +1,6 @@
 {
   "name": "dubai-sunlight",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Which side of a Dubai home gets the sun, when, and how strongly: sun position, sunrise and sunset, sun on walls facing any direction, clear-sky strength and how far sun reaches into a room. No dependencies.",
   "type": "module",
   "main": "./src/index.js",

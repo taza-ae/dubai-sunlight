@@ -175,8 +175,8 @@ See [every building and area of Dubai](https://taza.ae/dubai/) with registered s
 
 ## Also on
 
-Hugging Face and Kaggle editions, npm (`dubai-sunlight`) and PyPI (`dubai-sunlight`): links will be added here when
-they are live.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-sunlight) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-sunlight)
 
 ## How to cite
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-12-17
+
+- First release archived on Zenodo, with a DOI. No change in the code or the tables.
+
 ## 1.0.1 — 2026-12-17
 
 Editions only: the Hugging Face table viewer finds the tables in `data/`, Kaggle gets a description of every file and

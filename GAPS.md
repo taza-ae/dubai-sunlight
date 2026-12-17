@@ -10,5 +10,4 @@
 - **Heat inside a room** (glass, blinds, insulation, air conditioning) is not modelled.
 - **Hourly rows are averages over the month**, so the first and last hours of sun show part-minutes.
 - **Arabic summary** in the README is not yet read by a native speaker.
-- **Not yet built:** Hugging Face and Kaggle editions are prepared in `.github/editions/` but not uploaded; npm and PyPI
-  packages are ready but not published.
+- **npm and PyPI:** not published there; use the functions from this repository.
