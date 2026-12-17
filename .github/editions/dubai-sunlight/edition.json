@@ -22,5 +22,6 @@
     {"config_name": "sky_monthly", "data_files": "data/sky-monthly.csv"}
   ],
   "kaggle_keywords": ["earth and nature", "atmospheric science", "housing", "asia", "tabular"],
+  "sources": "Tables calculated from the solar position formulas of the NOAA Global Monitoring Laboratory and the Bird and Hulstrom (1981) clear-sky model. Haze and air moisture for each month come from the Copernicus Atmosphere Monitoring Service and ERA5 (Copernicus Climate Change Service), through Open-Meteo.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-sunlight"
 }
