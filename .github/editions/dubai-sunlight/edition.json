@@ -22,6 +22,5 @@
     {"config_name": "sky_monthly", "data_files": "data/sky-monthly.csv"}
   ],
   "kaggle_keywords": ["earth and nature", "atmospheric science", "housing", "asia", "tabular"],
-  "notebook_title": "",
   "credit_line": "Source: Taza (https://taza.ae), dubai-sunlight"
 }

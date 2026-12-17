@@ -150,11 +150,15 @@ Dubai's; pass your own to `bird_clear_sky`.
 
 ## More open data from Taza
 
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): what a home in Dubai costs to run
-- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): Dubai's coastline and islands
-- [makani](https://github.com/taza-ae/makani): Makani numbers to coordinates, offline
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): what apartments yield after the service charge
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
+  month since 1940
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
+  from satellite data
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 See [every building and area of Dubai](https://taza.ae/dubai/) with registered sale prices and rents, and
