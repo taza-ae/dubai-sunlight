@@ -6,7 +6,7 @@ Which side of a Dubai home gets the sun, when, and how strongly. Standard librar
 import dubai_sunlight as sun
 from datetime import datetime
 
-sun.sun_times(2027, 6, 21)["sunrise"]            # datetime(2027, 6, 21, 5, 29, 23)  Dubai time
+sun.sun_times(2027, 6, 21)["sunrise"]            # datetime(2027, 6, 21, 5, 29, 23, 777738)  Dubai time
 w = sun.wall_sun(datetime(2027, 7, 15, 16, 0), "W")  # naive datetimes are Dubai time (UTC+4)
 w["sun_on_wall"], round(w["total"])               # (True, 565)  W/m2, cloudless sky
 # a west window, glass from 0.9 to 2.4 m, under a 2 m balcony, at 5:30 pm in July
