@@ -9,8 +9,18 @@
 <meta property="og:title" content="Sun on a Dubai home">
 <meta property="og:description" content="Which side of a Dubai home gets the sun, when, and how strongly. Turn the home, pick a month, watch the sun move.">
 <meta property="og:image" content="https://taza-ae.github.io/dubai-sunlight/social.png">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://taza-ae.github.io/dubai-sunlight/">
 <link rel="stylesheet" href="style.css">
+<style>
+.map-note{margin:24px 0 18px;border-inline-start:4px solid #36ae99;border-radius:10px;background:rgba(74,173,154,.10);padding:16px 20px;line-height:1.55;font-size:16px;text-align:start;overflow-wrap:anywhere}
+.map-note h2{color:inherit;font-size:1.13em;line-height:1.3;letter-spacing:-.02em;margin:0 0 7px}
+.map-note p{margin:0;color:inherit;font-size:inherit}
+.map-note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.map-note a:hover{text-decoration-thickness:2px}
+html[lang=ar] .map-note [lang=en],html:not([lang=ar]) .map-note [lang=ar]{display:none}
+@media print{.map-note{display:none}}
+</style>
 </head>
 <body>
 <main class="app">
@@ -96,8 +106,12 @@
       <li><b>Shade from other towers, trees and fins is not included.</b> A low sun is easily blocked in the city; the first and last hour on a wall are the least certain.</li>
       <li>Sun reach assumes a wide window; heat inside also depends on glass, blinds and air conditioning.</li>
     </ul>
+<aside class="map-note">
+<h2>What I check outside the window</h2>
+<p>I use <a href="https://taza.ae/open-data/dubai-from-space/">my satellite map of vegetation</a> to spot green areas near a building. A green pixel can be grass or trees. For a flat on <a href="https://taza.ae/dubai/palm-jumeirah/">Palm Jumeirah</a>, I check the direction of the window and any buildings across the water before I interpret the sunlight hours.</p>
+</aside>
     <p class="cta"><a href="https://taza.ae/">See home prices and rents on the map of Dubai →</a></p>
-    <p class="small">Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+    <p class="small">I build the Taza property map and publish my data and tools for Dubai.
       Code and tables: <a href="https://github.com/taza-ae/dubai-sunlight">github.com/taza-ae/dubai-sunlight</a> (MIT, data CC BY 4.0).
       Source: Taza (https://taza.ae), dubai-sunlight</p>
   </section>
