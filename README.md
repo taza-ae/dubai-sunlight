@@ -4,6 +4,8 @@
 
 # dubai-sunlight: which side of a Dubai home gets the sun
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25564696.svg)](https://doi.org/10.5281/zenodo.25564696)
+
 When, for how long and how strongly the sun falls on each side of a home in Dubai: every month, every hour, all
 16 compass directions. Tables you can download, a phone-friendly compass page, and small Python and JavaScript
 functions with no dependencies. Pure geometry and astronomy plus a published clear-sky model.
@@ -158,11 +160,11 @@ Dubai's; pass your own to `bird_clear_sky`.
   from satellite data
 - [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
   JavaScript and Python
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sunlight&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-See [every building and area of Dubai](https://taza.ae/dubai/) with registered sale prices and rents, and
-[how the map counts](https://taza.ae/research/).
+See [every building and area of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sunlight&utm_content=readme) with registered sale prices and rents, and
+[how the map counts](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sunlight&utm_content=readme).
 
 ## ملخص بالعربية
 
@@ -175,6 +177,7 @@ See [every building and area of Dubai](https://taza.ae/dubai/) with registered s
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25564696) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-sunlight) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-sunlight)
 
@@ -187,6 +190,7 @@ See [every building and area of Dubai](https://taza.ae/dubai/) with registered s
   year      = {2026},
   version   = {1.0.2},
   url       = {https://github.com/taza-ae/dubai-sunlight},
+  doi       = {10.5281/zenodo.25564696},
   note      = {Source: Taza (https://taza.ae), dubai-sunlight}
 }
 ```

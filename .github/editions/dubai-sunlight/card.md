@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-sunlight"><img src="img/cover.png" alt="Sun on a Dubai home: which side gets the sun, month by month. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai sunlight on walls, by direction, month and hour
@@ -11,6 +13,7 @@ Hours of direct sun and modelled clear-sky energy on vertical walls facing each 
 and clock hour, plus sunrise, sunset and the sun's path for every day of the year.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (Python and JavaScript functions, method, accuracy checks) · [Sun compass](https://taza-ae.github.io/dubai-sunlight/) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-sunlight)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-sunlight)<!--/kaggle-->
 
 ## This edition
@@ -43,3 +46,17 @@ dust (CAMS) and moisture (ERA5); modelled for a cloudless day. **Shade from othe
 Service and Copernicus Climate Change Service information 2023-2025.
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+To cite: Taza, "dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_sunlight,
+  author       = {{Taza}},
+  title        = {dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-sunlight}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-sunlight}
+}
+```

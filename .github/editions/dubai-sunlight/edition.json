@@ -1,7 +1,7 @@
 {
   "name": "dubai-sunlight",
   "github": "taza-ae/dubai-sunlight",
-  "doi": "",
+  "doi": "10.5281/zenodo.25564696",
   "title": "Dubai Sunlight on Walls by Direction and Month",
   "subtitle": "Hours of direct sun and clear-sky energy on walls facing 16 directions",
   "pretty_name": "Dubai sunlight by wall direction, month and hour",
