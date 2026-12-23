@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-12-23
+
+- Sun compass page: a note on what is checked outside the window, greenery and nearby buildings. No change in the
+  code or the tables; the Python and JavaScript packages stay at 1.0.2.
+
 ## 1.0.2 — 2026-12-17
 
 - First release archived on Zenodo, with a DOI. No change in the code or the tables.
