@@ -63,11 +63,11 @@ sunTimes(2027, 6, 21).sunrise;                       // "05:29:24"
 Without a registry, straight from this repository:
 
 ```sh
-pip install "git+https://github.com/taza-ae/dubai-sunlight@v1.0.0#subdirectory=python"
+pip install "git+https://github.com/taza-ae/dubai-sunlight@v1.0.3#subdirectory=python"
 ```
 
 ```js
-import * as sun from "https://cdn.jsdelivr.net/gh/taza-ae/dubai-sunlight@v1.0.0/js/src/index.js";
+import * as sun from "https://cdn.jsdelivr.net/gh/taza-ae/dubai-sunlight@v1.0.3/js/src/index.js";
 ```
 
 ## What is in it
