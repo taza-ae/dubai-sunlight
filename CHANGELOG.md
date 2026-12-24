@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4 — 2026-12-24
+
+No change in the tables or in what the functions return.
+
+- The Python and JavaScript packages and `__version__` carry the number of the release again.
+- Python README: the example shows the sunrise the function returns.
+- Hugging Face and Kaggle cards: the archive on Zenodo is linked and the citation with its DOI is there.
+- Checks of the links and of the release number on every push.
+
 ## 1.0.3 — 2026-12-23
 
 - Sun compass page: a note on what is checked outside the window, greenery and nearby buildings. No change in the

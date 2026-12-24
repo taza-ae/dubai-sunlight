@@ -63,11 +63,11 @@ sunTimes(2027, 6, 21).sunrise;                       // "05:29:24"
 Without a registry, straight from this repository:
 
 ```sh
-pip install "git+https://github.com/taza-ae/dubai-sunlight@v1.0.3#subdirectory=python"
+pip install "git+https://github.com/taza-ae/dubai-sunlight@v1.0.4#subdirectory=python"
 ```
 
 ```js
-import * as sun from "https://cdn.jsdelivr.net/gh/taza-ae/dubai-sunlight@v1.0.3/js/src/index.js";
+import * as sun from "https://cdn.jsdelivr.net/gh/taza-ae/dubai-sunlight@v1.0.4/js/src/index.js";
 ```
 
 ## What is in it
@@ -188,7 +188,7 @@ See [every building and area of Dubai](https://taza.ae/dubai/?utm_source=github&
   author    = {{Taza}},
   title     = {dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly},
   year      = {2026},
-  version   = {1.0.3},
+  version   = {1.0.4},
   url       = {https://github.com/taza-ae/dubai-sunlight},
   doi       = {10.5281/zenodo.25564696},
   note      = {Source: Taza (https://taza.ae), dubai-sunlight}
