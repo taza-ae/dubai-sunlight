@@ -154,10 +154,10 @@ Dubai's; pass your own to `bird_clear_sky`.
 
 - [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
   month since 1940
+- [Dubai air](https://github.com/taza-ae/dubai-air): dust, haze and fine particles by month and by day, from five
+  open sources
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
-  from satellite data
 - [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
   JavaScript and Python
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sunlight&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
