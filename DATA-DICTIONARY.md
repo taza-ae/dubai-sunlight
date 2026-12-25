@@ -3,7 +3,7 @@
 All tables: central Dubai (25.2048 N, 55.2708 E), local time UTC+4, year 2027, cloudless sky, no shade from other
 buildings. UTF-8 CSV, comma-separated, header row. Licence CC BY 4.0. Source: Taza (https://taza.ae), dubai-sunlight
 
-## data/sun-daily.csv — one row per day (365 rows)
+## data/sun-daily.csv: one row per day (365 rows)
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -16,7 +16,7 @@ buildings. UTF-8 CSV, comma-separated, header row. Licence CC BY 4.0. Source: Ta
 | sunset_azimuth | degrees | Where the sun sets (270 = due west) |
 | noon_altitude | degrees | Height of the sun above the horizon at solar noon |
 
-## data/wall-sun-hourly.csv — month × clock hour × 16 directions (2,592 rows)
+## data/wall-sun-hourly.csv: month × clock hour × 16 directions (2,592 rows)
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -30,7 +30,7 @@ buildings. UTF-8 CSV, comma-separated, header row. Licence CC BY 4.0. Source: Ta
 
 Hours when the sun is down for the whole month are left out.
 
-## data/wall-sun-monthly.csv — month × 16 directions (192 rows)
+## data/wall-sun-monthly.csv: month × 16 directions (192 rows)
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -45,7 +45,7 @@ Hours when the sun is down for the whole month are left out.
 | clear_sky_kwh_m2_after_3pm | kWh/m² | Energy on the wall from 15:00 to sunset |
 | peak_w_m2 | W/m² | Highest minute value in the month |
 
-## data/sky-monthly.csv — one row per month (12 rows)
+## data/sky-monthly.csv: one row per month (12 rows)
 
 | Column | Type | Meaning |
 |---|---|---|
