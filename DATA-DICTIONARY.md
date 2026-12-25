@@ -51,7 +51,7 @@ Hours when the sun is down for the whole month are left out.
 |---|---|---|
 | month | 1-12 | Month |
 | day_length_h | hours | Average day length |
-| aod550 | — | Aerosol optical depth at 550 nm used by the model (median of daytime hours 2023-2025, CAMS) |
+| aod550 | no unit | Aerosol optical depth at 550 nm used by the model (median of daytime hours 2023-2025, CAMS) |
 | water_cm | cm | Precipitable water used by the model (median, ERA5) |
 | pressure_hpa | hPa | Surface pressure used by the model (median, ERA5) |
 | ghi_kwh_m2_day | kWh/m² | Modelled cloudless sun on flat ground, per day |
