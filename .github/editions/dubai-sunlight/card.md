@@ -40,12 +40,18 @@ Sun position: NOAA solar calculator formulas, checked against NASA JPL Horizons 
 Observatory (sunrise and sunset to the minute). Strength: Bird and Hulstrom (1981) clear-sky model with Dubai's monthly
 dust (CAMS) and moisture (ERA5); modelled for a cloudless day. **Shade from other buildings is not included.**
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
 ## Credit
 
 `Source: Taza (https://taza.ae), dubai-sunlight` · CC BY 4.0. Contains modified Copernicus Atmosphere Monitoring
 Service and Copernicus Climate Change Service information 2023-2025.
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 To cite: Taza, "dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly",
 {{GITHUB_URL}}, doi:{{DOI}}.
