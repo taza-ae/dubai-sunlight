@@ -1,6 +1,6 @@
 {
   "title": "dubai-sunlight: which side of a Dubai home gets the sun, when, and how strongly",
-  "description": "<p>Sun position, sunrise and sunset, hours of direct sun and modelled clear-sky strength on vertical walls facing 16 compass directions in Dubai, by month and hour, and how far sun reaches into a room. Python and JavaScript functions, tables for central Dubai and an interactive compass page. Checked against NASA JPL Horizons, USNO and NREL SPA. Shade from other buildings is not included. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, dubai-sunlight.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>Sun position, sunrise and sunset, hours of direct sun and modelled clear-sky strength on vertical walls facing 16 compass directions in Dubai, by month and hour, and how far sun reaches into a room. Python and JavaScript functions, tables for central Dubai and an interactive compass page. Checked against NASA JPL Horizons, USNO and NREL SPA. Shade from other buildings is not included. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, dubai-sunlight.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "upload_type": "software",
   "creators": [
     {
